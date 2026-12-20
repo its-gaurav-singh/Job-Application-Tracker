@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Application Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div>
+        <h1>Job Application Tracker</h1>
+        <p class="subtitle">Track roles, statuses, and interview notes in one place.</p>
+      </div>
+      <div class="stats" id="stats"></div>
+    </header>
+
+    <form id="application-form" class="card form-grid">
+      <input type="text" id="company" placeholder="Company (e.g., Stripe)" required />
+      <input type="text" id="role" placeholder="Role (e.g., Frontend Engineer)" required />
+      <input type="date" id="applied-date" required />
+      <select id="status">
+        <option value="Applied">Applied</option>
+        <option value="Interview">Interview</option>
+        <option value="Offer">Offer</option>
+        <option value="Rejected">Rejected</option>
+      </select>
+      <input type="url" id="link" placeholder="Job link (optional)" />
+      <input type="text" id="notes" placeholder="Notes (optional)" />
+      <button type="submit" class="btn-primary">Add Application</button>
+    </form>
+
+    <section class="toolbar">
+      <input type="search" id="search-input" placeholder="Search company or role..." />
+      <select id="status-filter">
+        <option value="All">All Statuses</option>
+        <option value="Applied">Applied</option>
+        <option value="Interview">Interview</option>
+        <option value="Offer">Offer</option>
+        <option value="Rejected">Rejected</option>
+      </select>
+    </section>
+
+    <section class="card table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Company</th>
+            <th>Role</th>
+            <th>Date</th>
+            <th>Status</th>
+            <th>Notes</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="applications-body"></tbody>
+      </table>
+      <p id="empty-state" class="empty-state">No applications yet. Add your first one above.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
