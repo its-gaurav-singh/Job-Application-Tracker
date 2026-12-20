@@ -21,7 +21,7 @@ A clean web application designed to help job seekers and students track job and 
 ### Prerequisites
 - [Node.js](https://nodejs.org/) (v18 or higher recommended)
 - Git
-
+**Live Demo:** https://its-gaurav-singh.github.io/Job-Application-Tracker/
 ### Installation
 1. Clone the repository:
    ```bash
